@@ -5,3 +5,10 @@ Welcome to the dev-conf wiki!
 ```
 aws sso login --sso-session my-sso
 ```
+
+### cdk
+
+```
+aws cloudformation describe-stacks --stack-name CDKToolkit
+aws cloudformation delete-stack --stack-name CDKToolkit
+```
